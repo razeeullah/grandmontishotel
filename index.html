@@ -1,0 +1,964 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>Grand Montis, Thandiani — Homepage Concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="ribbon">
+  <div class="wrap">
+    <span><b>Redesign concept</b> &nbsp;Grand Montis, Thandiani — demo for the client pitch</span>
+    <span class="actions">
+      <button class="pitch-start js-start-pitch" type="button">▶ Guided pitch</button>
+      <label><input type="checkbox" id="notesToggle"> Concept notes</label>
+    </span>
+  </div>
+</div>
+
+<div class="topbar">
+  <div class="wrap">
+    <span class="tb-left"><span class="tb-addr">Main Thandiani Road, Gali Banian, Abbottabad</span>
+    <a href="tel:+923350000996">+92-335-0000996</a></span>
+    <span class="tb-right">
+      <button type="button" data-account="Register">Register</button>
+      <button type="button" data-account="Sign in">Sign in</button>
+      <label><span class="sr-only" style="position:absolute;left:-9999px">Language</span>
+      <select id="langSel" aria-label="Language"><option selected>English</option></select></label>
+    </span>
+  </div>
+</div>
+
+<header id="siteHeader">
+  <div class="bar">
+    <a class="logo" href="#top" aria-label="Grand Montis home">
+      <span class="name">Grand Montis</span>
+      <span class="sub" style="display:block">Thandiani · Abbottabad</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav">Menu</button>
+    <nav aria-label="Primary" id="mainNav">
+      <a href="#top">Home</a><a href="#about">About Us</a><a href="#rooms">Hotel</a>
+      <a href="#tour">3D Tour</a><a href="#meetings">Meetings</a><a href="#dining">Dining</a>
+      <a href="#blog">Blog</a><a href="#contact">Contact Us</a><button type="button" class="nav-acct" data-account="Register">Register</button><button type="button" class="nav-acct" data-account="Sign in">Sign in</button>
+    </nav>
+    <div class="nav-cta">
+      <span class="rating-chip"><b>★ 4.5</b> · 87 Google reviews</span>
+      <a class="btn" href="#book">Book Now</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO — clear: the real hotel, one headline, two actions. No form, no snow. -->
+<div class="hero" id="top">
+  <img class="bg" src="assets/montis-day.jpg" alt="Grand Montis Hotel in Thandiani by day — white buildings with red roofs and a glass lift tower above terraced gardens and flowers">
+  <div class="wrap hero-inner">
+    <div class="kicker">A Majestic Escape in Thandiani</div>
+    <h1>Above the crowds. <em>In the pines.</em></h1>
+    <p class="lead">Pine forest, terraced lawns, rooms built around the view — Thandiani&rsquo;s quiet escape.</p>
+    <div class="hero-cta">
+      <a class="btn" href="#book">Book Your Stay</a>
+      <a class="btn ghost" href="#tour">Explore the 3D Tour</a>
+    </div>
+    <div class="note"><span class="num">1</span><span><b>A clear hero — the hotel itself, nothing in the way.</b> It opens on Grand Montis by day: terraced gardens, flowers, red roofs and the glass lift tower, not a stock ridge. No form, no effects — one promise and two actions. Booking lives with the rooms below, where dates + room go straight into a pre-filled WhatsApp enquiry, every tap tracked.</span></div>
+  </div>
+</div>
+
+<!-- INTRO -->
+<section>
+  <div class="wrap intro">
+    <figure class="ph reveal" style="margin:0">
+      <img src="assets/deluxe.jpg" alt="Deluxe Room at Grand Montis with a full wall of pine forest outside the window">
+      <figcaption>Deluxe Room — the pines are the wallpaper.</figcaption>
+    </figure>
+    <div class="reveal">
+      <div class="eyebrow">Welcome to Grand Montis</div>
+      <h2>Murree has the crowds. <em>Thandiani has the quiet.</em></h2>
+      <p>At 2,750 metres — higher than Nathia Gali, far quieter than Murree. Pine forest, evening mist, bonfire nights.</p>
+      
+      <div class="stats">
+        <div><b>20+ yrs</b><span>In Thandiani</span></div>
+        <div><b>★ 4.5</b><span>87 Google reviews</span></div>
+        <div><b>~1 hr</b><span>From Abbottabad</span></div>
+      </div>
+      <div class="note"><span class="num">2</span><span><b>Positioning before decoration.</b> One promise — “the quiet escape” — repeated everywhere. The current site's “refined comfort / elegant interiors” could describe any hotel in Pakistan; this copy could only describe Grand Montis.</span></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- SCROLL FILM — the real hotel, scrubbed by scrolling -->
+<section class="film" id="film" aria-label="Scroll through the Grand Montis hotel film">
+  <div class="film-stage">
+    <video id="filmVideo" src="assets/hotel-film.mp4" poster="assets/hotel-film-poster.jpg"
+      muted playsinline preload="metadata" aria-label="Film tour of Grand Montis Hotel — aerial views, entrance, glass lift, dining, lawns, rooms and breakfast above the clouds"></video>
+    <div class="film-head">
+      <div class="eyebrow">The hotel film</div>
+      <h2>The real Grand Montis, <em>frame by frame</em></h2>
+    </div>
+
+    <div class="film-caps" id="filmCaps">
+      <article class="film-cap active" data-at="0">
+        <span class="ch">Chapter 1 · The arrival</span>
+        <h3>Arrive above the valley</h3>
+        <p>Red roofs, terraced lawns and the glass lift tower — the hotel from the sky, by day and lit up by night.</p>
+      </article>
+      <article class="film-cap" data-at="0.135" aria-hidden="true">
+        <span class="ch">Chapter 2 · Welcome</span>
+        <h3>Grand Montis, Thandiani</h3>
+        <p>The sign, the entrance, and the glass lift that carries you up through the pines.</p>
+      </article>
+      <article class="film-cap" data-at="0.22" aria-hidden="true">
+        <span class="ch">Chapter 3 · Dining &amp; lawns</span>
+        <h3>Dine with the ridge in view</h3>
+        <p>DinX behind glass, balconies over the forest, and the lawns as dusk settles on Thandiani.</p>
+      </article>
+      <article class="film-cap" data-at="0.33" aria-hidden="true">
+        <span class="ch">Chapter 4 · Step inside</span>
+        <h3>The welcome</h3>
+        <p>Check in, slow down — the lounge, the corridors, and space that feels like a mountain lodge, not a city hotel.</p>
+      </article>
+      <article class="film-cap" data-at="0.415" aria-hidden="true">
+        <span class="ch">Chapter 5 · Rooms</span>
+        <h3>Sleep in the pines</h3>
+        <p>Warm rooms, deep beds and windows full of forest — made for slow mornings and cold, quiet nights.</p>
+      </article>
+      <article class="film-cap" data-at="0.70" aria-hidden="true">
+        <span class="ch">Chapter 6 · The ridge</span>
+        <h3>Mist over Thandiani</h3>
+        <p>Clouds roll through the valley below the hotel. This is the view Murree can't give you.</p>
+      </article>
+      <article class="film-cap" data-at="0.80" aria-hidden="true">
+        <span class="ch">Chapter 7 · Breakfast</span>
+        <h3>Breakfast above the clouds</h3>
+        <p>Chai, eggs and the whole Galyat spread out beneath your table.</p>
+      </article>
+      <article class="film-cap" data-at="0.915" aria-hidden="true">
+        <span class="ch">Grand Montis Hotel</span>
+        <h3>Dine above the clouds</h3>
+        <p>Where mountains meet unforgettable moments.</p>
+        <a class="btn" href="#book">Book your stay</a>
+      </article>
+    </div>
+
+    <div class="film-rail" aria-label="Film chapters">
+      <span class="fill" id="filmFill"></span>
+      <button class="film-dot active" style="top:0%" data-go="0" aria-label="Go to chapter 1, the arrival"></button>
+      <button class="film-dot" style="top:13.5%" data-go="0.135" aria-label="Go to chapter 2, welcome"></button>
+      <button class="film-dot" style="top:22%" data-go="0.22" aria-label="Go to chapter 3, dining and lawns"></button>
+      <button class="film-dot" style="top:33%" data-go="0.33" aria-label="Go to chapter 4, step inside"></button>
+      <button class="film-dot" style="top:41.5%" data-go="0.415" aria-label="Go to chapter 5, rooms"></button>
+      <button class="film-dot" style="top:70%" data-go="0.70" aria-label="Go to chapter 6, mist over Thandiani"></button>
+      <button class="film-dot" style="top:80%" data-go="0.80" aria-label="Go to chapter 7, breakfast"></button>
+      <button class="film-dot" style="top:91.5%" data-go="0.915" aria-label="Go to the finale"></button>
+    </div>
+
+    <div class="film-hint" id="filmHint">Scroll — the film plays as you move <span class="arr" aria-hidden="true">↓</span></div>
+    <div class="film-controls">
+      <button type="button" id="filmPlay" aria-label="Play the hotel film">▶ Play film</button>
+      <a href="#stay">Skip film ↓</a>
+    </div>
+    <div class="note"><span class="num">▶</span><span><b>The hotel's own film, turned into the scroll.</b> No stock footage — this is Grand Montis itself, scrubbed frame by frame as the guest scrolls, with chapters that end in a booking action. It proves the property before the scrollable 3D model sells the experience.</span></div>
+  </div>
+</section>
+
+<!-- ACCOMMODATION / DINING / MEETINGS -->
+<section id="stay" style="padding-top:20px" aria-label="Accommodation, dining and meetings">
+  <div class="wrap">
+    <div class="trio reveal">
+      <article>
+        <div class="eyebrow">Accommodation</div><h3>Rooms in the pines</h3>
+        <p>Four room types, every window on the forest.</p>
+        <a class="link-btn" href="#rooms">Choose your room →</a>
+      </article>
+      <article>
+        <div class="eyebrow">Dining</div><h3>DinX Restaurant</h3>
+        <p>Local and international dishes, served with the ridge in view.</p>
+        <a class="link-btn" href="#dining">See dining →</a>
+      </article>
+      <article>
+        <div class="eyebrow">Meetings</div><h3>Gatherings that land</h3>
+        <p>Boardrooms to weddings, handled end to end.</p>
+        <a class="link-btn" href="#meetings">Plan a meeting →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 3D MODEL TOUR — Grand Montis modelled from the hotel photographs -->
+<section class="tour ptour" id="tour" aria-label="Scrollable 3D model tour of Grand Montis, from day to night">
+  <div class="ptour-stage" id="ptourStage">
+    <canvas id="mtourCanvas" aria-label="Grand Montis Hotel in 3D, modelled feature by feature from the hotel's photographs — white buildings with red roofs and a glass lift tower above terraced gardens. Drag sideways to look around; scroll to move through the tour from day to night."></canvas>
+    <img class="ptour-fallback" src="assets/montis-day.jpg" alt="Grand Montis Hotel by day — terraced gardens and flowers below white buildings with red roofs and a glass lift tower">
+    <div class="ptour-shade" aria-hidden="true"></div>
+    <div class="mtour-chip">3D model · from the photographs</div>
+
+    <div class="ptour-head">
+      <div class="eyebrow">Scrollable 3D tour · Day to night</div>
+      <h2>The hotel itself, <em>in 3D</em></h2>
+      <p class="ptour-hint">Scroll to travel the property — drag to look around. <span class="arr" aria-hidden="true">↓</span></p>
+    </div>
+
+    <div class="ptour-bottom">
+      <div class="ptour-caps" id="ptourCaps">
+        <article class="ptour-cap active">
+          <span class="stop">01 · Gardens &amp; terraces</span>
+          <h3>Arrive through the gardens</h3>
+          <p>Terraced lawns, statues, stone walls.</p>
+        </article>
+        <article class="ptour-cap" aria-hidden="true">
+          <span class="stop">02 · The glass lift</span>
+          <h3>Rise through the pines</h3>
+          <p>Freestanding glass lift, bridge at the top.</p>
+        </article>
+        <article class="ptour-cap" aria-hidden="true">
+          <span class="stop">03 · Balconies &amp; rooms</span>
+          <h3>Every balcony, the forest</h3>
+          <p>White balconies along every floor.</p>
+          <a class="link-btn" href="#rooms">See the rooms →</a>
+        </article>
+        <article class="ptour-cap" aria-hidden="true">
+          <span class="stop">04 · Terraces at dusk</span>
+          <h3>Dusk settles on Thandiani</h3>
+          <p>The terrace lights come on, one by one.</p>
+        </article>
+        <article class="ptour-cap" aria-hidden="true">
+          <span class="stop">05 · Evening lights</span>
+          <h3>The hotel, lit for the night</h3>
+          <p>Warm windows on a quiet ridge.</p>
+          <a class="btn" href="#book">Book your stay</a>
+        </article>
+      </div>
+      <div class="mtour-tools" role="group" aria-label="3D model lighting and view">
+        <button type="button" data-mode="auto" aria-pressed="true">Auto light</button>
+        <button type="button" data-mode="0" aria-pressed="false">Day</button>
+        <button type="button" data-mode="1" aria-pressed="false">Dusk</button>
+        <button type="button" data-mode="2" aria-pressed="false">Night</button>
+        <button type="button" id="snowToggle" aria-pressed="true">Snow</button>
+        <span class="sep" aria-hidden="true"></span>
+        <button type="button" id="mtourExplode" aria-pressed="false">Exploded view</button>
+      </div>
+      <div class="tour-controls">
+        <button class="tour-btn" id="tourPrev" aria-label="Previous stop" disabled>↑</button>
+        <button class="tour-btn" id="tourNext" aria-label="Next stop">↓</button>
+        <span class="tour-count" id="tourCount" aria-live="polite">Stop 1 of 5</span>
+        <a class="tour-skip" href="#rooms">Skip tour ↓</a>
+      </div>
+    </div>
+
+    <div class="mtour-drag" id="mtourDrag">Drag to look around</div>
+    <div class="tour-rail" aria-label="Tour stops">
+      <div class="tour-rail-line"><span id="tourFill"></span></div>
+      <button class="tour-dot active" data-go="0" aria-label="Go to stop 1, gardens and terraces">1</button>
+      <button class="tour-dot" data-go="1" aria-label="Go to stop 2, the glass lift">2</button>
+      <button class="tour-dot" data-go="2" aria-label="Go to stop 3, balconies and rooms">3</button>
+      <button class="tour-dot" data-go="3" aria-label="Go to stop 4, terraces at dusk">4</button>
+      <button class="tour-dot" data-go="4" aria-label="Go to stop 5, evening lights">5</button>
+    </div>
+    <div class="note ptour-note"><span class="num">◐</span><span><b>A true 3D render of the hotel.</b> Every block is modelled from the photographs and aerials — upper terrace block, centre block with its red hip roof, turret and dormer, four-storey right wing with glass gable, freestanding checkered glass lift, lower terrace building, lawns, statues, gazebos, stone terraces and the pine hill — then lit day to dusk to night as the guest scrolls. Drag to look around; exploded view lifts every roof.</span></div>
+  </div>
+</section>
+
+<!-- ROOMS -->
+<section class="rooms-sec" id="rooms">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Hotel · Choose your rooms</div>
+      <h2>Featured rooms, <em>real rates</em></h2>
+      <p>Real published rates. Book direct, pay no commission.</p>
+    </div>
+    <div class="room-grid">
+      <article class="room reveal">
+        <div class="ph"><img src="assets/twin.webp" alt="Standard Room balcony looking over pine-covered mountains at dusk"><span class="tag">Great value</span></div>
+        <div class="body">
+          <h3>Standard Room</h3>
+          <p>Mountain views, modern comforts.</p>
+          <ul><li>Adult 2</li><li>Child 1</li><li>Mountain view</li><li>En-suite</li></ul>
+          <div class="foot"><div class="rate"><small>Published rate</small><b data-rate-display="Standard Room">Rs 9,500 / night</b></div>
+          <span><button class="link-btn" data-view-room="Standard Room">View room</button><button class="link-btn" data-room="Standard Room">Book →</button></span></div>
+        </div>
+      </article>
+      <article class="room reveal">
+        <div class="ph"><img src="assets/royal.jpg" alt="Royal Suite opening onto a private terrace and lawn"><span class="tag">Special rate · save 59%</span></div>
+        <div class="body">
+          <h3>Royal Suite</h3>
+          <p>Private terrace over the lawn.</p>
+          <ul><li>Adult 2</li><li>Child 1</li><li>Private terrace</li><li>En-suite</li></ul>
+          <div class="foot"><div class="rate"><small>Special rate</small><span class="was">Rs 22,000</span><b data-rate-display="Royal Suite">Rs 9,000 / night</b></div>
+          <span><button class="link-btn" data-view-room="Royal Suite">View room</button><button class="link-btn" data-room="Royal Suite">Book →</button></span></div>
+        </div>
+      </article>
+      <article class="room reveal">
+        <div class="ph"><img src="assets/family.jpg" alt="Family Executive with king bed and sitting chair"><span class="tag">For families</span></div>
+        <div class="body">
+          <h3>Family Executive</h3>
+          <p>Space for the whole family.</p>
+          <ul><li>Adult 2</li><li>Child 1</li><li>Sitting area</li><li>En-suite</li></ul>
+          <div class="foot"><div class="rate"><small>Published rate</small><b data-rate-display="Family Executive">Rs 28,000 / night</b></div>
+          <span><button class="link-btn" data-view-room="Family Executive">View room</button><button class="link-btn" data-room="Family Executive">Book →</button></span></div>
+        </div>
+      </article>
+      <article class="room reveal">
+        <div class="ph"><img src="assets/deluxe.jpg" alt="Deluxe Room with king bed and pine forest view"><span class="tag">Most booked</span></div>
+        <div class="body">
+          <h3>Deluxe Room</h3>
+          <p>King bed, wall of glass, pines beyond.</p>
+          <ul><li>Adult 2</li><li>Child 0</li><li>Forest-view window</li><li>En-suite</li></ul>
+          <div class="foot"><div class="rate"><small>Published rate</small><b data-rate-display="Deluxe Room">Rs 14,500 / night</b></div>
+          <span><button class="link-btn" data-view-room="Deluxe Room">View room</button><button class="link-btn" data-room="Deluxe Room">Book →</button></span></div>
+        </div>
+      </article>
+    </div>
+    <div class="book-wrap reveal">
+      <div class="book-head">
+        <div class="eyebrow">Book direct</div>
+        <h3>Check availability</h3>
+        <p>Choose your dates and room — we confirm personally on WhatsApp, at the best rate we offer anywhere. No agent commission.</p>
+      </div>
+      <form class="booking" id="book" aria-label="Check availability">
+        <div class="field"><label for="checkin">Check-in</label><input type="date" id="checkin" required></div>
+        <div class="field"><label for="checkout">Check-out</label><input type="date" id="checkout" required></div>
+        <div class="field"><label for="guests">Guests</label>
+          <select id="guests"><option>2 guests</option><option>1 guest</option><option>3 guests</option><option>4 guests</option><option>5 guests</option><option>6+ guests</option></select></div>
+        <div class="field"><label for="roomSel">Room</label>
+          <select id="roomSel">
+            <option>Best available</option><option>Standard Room</option><option>Deluxe Room</option>
+            <option>Royal Suite</option><option>Family Executive</option>
+          </select></div>
+        <button class="btn" type="submit">Book Your Stay</button>
+      </form>
+    </div>
+    <div class="note"><span class="num">3</span><span><b>The hotel’s real published rates, finally selling.</b> Standard Rs 9,500 · Deluxe Rs 14,500 · Royal Suite Rs 9,000 (was Rs 22,000) · Family Executive Rs 28,000 — with adult/child occupancy on every card. The current site even shows the Royal Suite as “-144% Off”; here the maths is right (59% saved) and every card ends in a booking enquiry.</span></div>
+  </div>
+</section>
+
+<!-- DIRECT -->
+<section class="direct">
+  <div class="wrap grid">
+    <div class="reveal">
+      <div class="eyebrow">Book direct</div>
+      <h2>The best rate is <em>never</em> on a booking site</h2>
+      <p>Book here or on WhatsApp and you deal with the hotel itself — no middleman.</p>
+      <a class="btn" href="#book" style="margin-top:14px">Start a direct booking</a>
+      <div class="note"><span class="num">4</span><span><b>Direct-booking perks must be honourable.</b> Final perks are agreed with the hotel (best rate, breakfast, late checkout) — only what staff can actually deliver, stated plainly. That's what moves guests off OTAs.</span></div>
+    </div>
+    <ul class="perks reveal">
+      <li><span class="n">i.</span><div><b>Best-rate promise</b><span>Find it cheaper for the same room and dates — tell us, and we match it.</span></div></li>
+      <li><span class="n">ii.</span><div><b>Confirmed by a person</b><span>Your WhatsApp enquiry is answered by the hotel team, not a call centre.</span></div></li>
+      <li><span class="n">iii.</span><div><b>Flexible changes</b><span>Date changes handled directly with us — no agent tickets, no waiting.</span></div></li>
+      <li><span class="n">iv.</span><div><b>Requests that land</b><span>Extra bedding, early check-in, a table by the window — asked once, noted once.</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- DINING -->
+<section id="dining">
+  <div class="wrap split">
+    <div class="ph reveal"><img src="assets/dining.jpg" alt="DinX Restaurant interior at Grand Montis with buffet and lounge seating"></div>
+    <div class="reveal">
+      <div class="eyebrow">Signature dining · DinX Restaurant</div>
+      <h2>Savor the flavors <em>of luxury</em></h2>
+      <p>Local Pakistani classics and international favourites, in a glass-walled room over the forest.</p>
+      
+      <ul class="tick-list">
+        <li>Breakfast, lunch &amp; dinner — buffet and à la carte</li>
+        <li>Local and international dishes, quality ingredients</li>
+        <li>Family and group seating, events on request</li>
+      </ul>
+      <div class="menu-preview">
+        <h3>From the DinX menu</h3>
+        <div class="menu-row"><b>Breakfast</b><i></i><span>Buffet, before the mist lifts</span></div>
+        <div class="menu-row"><b>Local dishes</b><i></i><span>The flavours of the Galyat</span></div>
+        <div class="menu-row"><b>International</b><i></i><span>Continental &amp; family favourites</span></div>
+        <div class="menu-row"><b>Chai &amp; lounge</b><i></i><span>After dinner, by the fire</span></div>
+      </div>
+      <button class="btn dark" data-room="Best available" data-note="table">Reserve a table</button>
+      <div class="note"><span class="num">5</span><span><b>Real photography only.</b> Room and dining photos on this concept are Grand Montis's own. The final build budgets one proper shoot — dawn mist, terrace, bonfire at night — worth more than any plugin.</span></div>
+    </div>
+  </div>
+</section>
+
+
+  <div class="wrap"><div class="pillars reveal">
+    <div class="pillar"><div class="eyebrow">01</div><h3>Elegant Ambiance</h3><p>Warm wood, soft light, the ridge outside.</p></div>
+    <div class="pillar"><div class="eyebrow">02</div><h3>Curated Cuisine</h3><p>Local flavours, international favourites.</p></div>
+    <div class="pillar"><div class="eyebrow">03</div><h3>Exceptional Service</h3><p>Personal, unhurried, remembered.</p></div>
+  </div></div>
+
+<!-- EXPERIENCES -->
+<section id="experiences" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Experiences</div>
+      <h2>Days in the pines, <em>nights by the fire</em></h2>
+      <p>Walks, views, and nights by the fire.</p>
+    </div>
+    <div class="exp-grid">
+      <article class="exp reveal"><img src="assets/bonfire.jpg" alt="Bonfire on a lawn at night under a starry mountain sky">
+        <div class="in"><h3>The bonfire</h3><p>Every clear night, the fire is lit. Chai, stories, and a sky full of stars at 2,750 m.</p></div></article>
+      <article class="exp reveal"><img src="assets/forest.jpg" alt="Mist rolling through pine forest on the Thandiani ridge">
+        <div class="in"><h3>Forest walks &amp; trekking</h3><p>Pine trails from the door, with local guidance arranged by our team.</p></div></article>
+      <article class="exp reveal"><img src="assets/montis-dusk.jpg" alt="Grand Montis Hotel at dusk, terrace lights glowing above the stone terraces">
+        <div class="in"><h3>The evening ridge</h3><p>Watch the light leave the Kashmir and Kohistan ranges from the terrace.</p></div></article>
+    </div>
+    <div class="note"><span class="num">6</span><span><b>Experiences are packages waiting to happen.</b> Bonfire + dinner + Royal Suite is a honeymoon product; trekking + family suite is a weekend product. The offers section below turns moments into priced packages.</span></div>
+  </div>
+</section>
+
+
+<!-- FACILITIES -->
+<section class="facilities-sec" id="facilities">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Facilities &amp; amenities</div>
+      <h2>Everything <em>within reach</em></h2>
+      <p>Ten comforts, one quiet ridge — nothing to leave for.</p>
+    </div>
+    <div class="amen-grid">
+      <article class="amen wide reveal">
+        <img src="assets/amen-suite.jpg" alt="A Grand Montis suite with a dressed double bed, sofa and warm lamplight" loading="lazy">
+        <div class="in"><span class="no">01</span><h3>Luxury Rooms &amp; Suites</h3>
+        <p>Four room types, every window on the pines.</p></div>
+      </article>
+      <article class="amen reveal">
+        <img src="assets/amen-dining.jpg" alt="DinX Restaurant tables set before a full wall of glass over the pine forest" loading="lazy">
+        <div class="in"><span class="no">02</span><h3>Restaurant &amp; Café</h3>
+        <p>DinX — dine above the clouds.</p></div>
+      </article>
+      <article class="amen icon-card reveal">
+        <div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2.5 9a15 15 0 0 1 19 0"/><path d="M5.5 12.5a10.5 10.5 0 0 1 13 0"/><path d="M8.6 16a6 6 0 0 1 6.8 0"/><circle cx="12" cy="19.4" r="1" fill="#e8c9a0" stroke="none"/></svg></div>
+        <div class="in"><span class="no">03</span><h3>High-Speed Wi-Fi</h3>
+        <p>Connected above the clouds — if you want to be.</p></div>
+      </article>
+      <article class="amen reveal">
+        <img src="assets/amen-breakfast.jpg" alt="Breakfast served at a window table overlooking the green Thandiani valley" loading="lazy">
+        <div class="in"><span class="no">04</span><h3>24/7 Room Service</h3>
+        <p>Chai at midnight, breakfast in bed.</p></div>
+      </article>
+      <article class="amen icon-card reveal">
+        <div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="9" r="4.2"/><path d="M11 5.8 20.5 3"/><circle cx="16.5" cy="16.5" r="4.2"/><path d="M6.8 7.8h.01M15.3 15.3h.01"/></svg></div>
+        <div class="in"><span class="no">05</span><h3>Snooker / Billiard Room</h3>
+        <p>Evenings indoors, sorted.</p></div>
+      </article>
+      <article class="amen wide reveal">
+        <img src="assets/amen-events.jpg" alt="Grand Montis from above — terraced lawns and red-roofed buildings ready for gatherings" loading="lazy">
+        <div class="in"><span class="no">06</span><h3>Meeting &amp; Event Spaces</h3>
+        <p>Weddings, retreats and celebrations on the terraces.</p></div>
+      </article>
+      <article class="amen reveal">
+        <img src="assets/amen-parking.jpg" alt="The Grand Montis entrance forecourt with guest parking in front of the hotel" loading="lazy">
+        <div class="in"><span class="no">07</span><h3>Complimentary Parking</h3>
+        <p>Drive up, park, exhale.</p></div>
+      </article>
+      <article class="amen reveal">
+        <img src="assets/bonfire.jpg" alt="A bonfire burning under a starry mountain sky at Grand Montis" loading="lazy">
+        <div class="in"><span class="no">08</span><h3>Bonfire Area</h3>
+        <p>Lit every clear night, under the stars.</p></div>
+      </article>
+      <article class="amen reveal">
+        <img src="assets/amen-forest.jpg" alt="Pine forest trails rolling over the Thandiani ridge below the hotel" loading="lazy">
+        <div class="in"><span class="no">09</span><h3>Trekking Support</h3>
+        <p>Pine trails from the door, guides arranged.</p></div>
+      </article>
+      <article class="amen icon-card reveal">
+        <div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 2.6v5.2c0 4.6-3 8-7 10.2-4-2.2-7-5.6-7-10.2V5.6z"/><path d="M9 11.6l2.2 2.2L15.4 9.6"/></svg></div>
+        <div class="in"><span class="no">10</span><h3>24/7 Security</h3>
+        <p>A quiet ridge, watched over day and night.</p></div>
+      </article>
+    </div>
+    <div class="note"><span class="num">11</span><span><b>Nothing from the current site is lost.</b> All ten facilities from grandmontishotel.com and its social pages are here — now as picture cards shot from the hotel's own film and photographs, so guests see the suite, the dining room and the lawns instead of reading a diamond-bullet list.</span></div>
+  </div>
+</section>
+
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Gallery</div>
+      <h2>Sell the stay <em>before the rate</em></h2>
+      <p>Tap any photo.</p>
+    </div>
+    <div class="gallery-grid reveal">
+      <button type="button" data-gallery data-cap="Grand Montis at night — warm windows, terrace lights"><img src="assets/montis-night.jpg" alt="Grand Montis Hotel at night — warm lit windows and terrace lights on the dark hillside"><span>Lit for the night</span></button>
+      <button type="button" data-gallery data-cap="The gardens by day — terraces, flowers, red roofs"><img src="assets/montis-day.jpg" alt="Grand Montis Hotel by day above terraced gardens and flowers"><span>The gardens, by day</span></button>
+      <button type="button" data-gallery data-cap="Dusk on the terraces"><img src="assets/montis-dusk.jpg" alt="Grand Montis Hotel at dusk, balconies and windows glowing"><span>Dusk on the terraces</span></button>
+      <button type="button" data-gallery data-cap="Grand Montis from above — a majestic escape in Thandiani"><img src="assets/aerial.jpg" alt="Aerial view of Grand Montis Hotel — red roofs, glass lift tower, terraced lawns, gazebo and pine forest"><span>The hotel, from above</span></button>
+      <button type="button" data-gallery data-cap="DinX Restaurant"><img src="assets/dining.jpg" alt="DinX Restaurant interior"><span>DinX dining</span></button>
+      <button type="button" data-gallery data-cap="Royal Suite terrace"><img src="assets/royal.jpg" alt="Royal Suite opening onto its private terrace"><span>Royal Suite</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- OFFERS -->
+<section class="offers-sec" id="offers">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Offers &amp; packages</div>
+      <h2>Weekends, <em>already planned</em></h2>
+      <p>Our own packages — priced by the hotel, booked direct.</p>
+    </div>
+    <div class="offer-grid">
+      <article class="offer reveal">
+        <span class="when">Fri – Sun · Families</span><h3>Weekend Family Escape</h3>
+        <p>Two nights in the Family Executive with the mountain doing the entertaining.</p>
+        <ul><li>Family Executive, 2 nights</li><li>Daily breakfast at DinX</li><li>Bonfire evening included</li><li>Late checkout on Sunday</li></ul>
+        <div class="foot"><button class="link-btn" data-room="Family Executive" data-note="Weekend Family Escape package">Get package price →</button></div>
+      </article>
+      <article class="offer reveal">
+        <span class="when">Couples · Any 2 nights</span><h3>Honeymoon Suite</h3>
+        <p>The Royal Suite, its private terrace, and nobody else's schedule.</p>
+        <ul><li>Royal Suite, 2 nights</li><li>Private-terrace breakfast</li><li>Candlelit DinX dinner</li><li>Bonfire for two</li></ul>
+        <div class="foot"><button class="link-btn" data-room="Royal Suite" data-note="Honeymoon Suite package">Get package price →</button></div>
+      </article>
+      <article class="offer reveal">
+        <span class="when">Teams · Weekdays</span><h3>Corporate Retreat</h3>
+        <p>Meetings above the clouds, with the forest as the breakout room.</p>
+        <ul><li>Meeting space &amp; setup</li><li>Rooms for the whole team</li><li>Full-board dining</li><li>Bonfire &amp; team evening</li></ul>
+        <div class="foot"><button class="link-btn" data-room="Best available" data-note="Corporate Retreat">Plan a retreat →</button></div>
+      </article>
+    </div>
+    <div class="note"><span class="num">7</span><span><b>An offers page the hotel controls.</b> The audit found agents selling a PKR 79,999 couple package while the hotel's own site had no offers page at all. Package prices are set with the hotel in the final build — never invented.</span></div>
+  </div>
+</section>
+
+
+<!-- MEETINGS & EVENTS -->
+<section id="meetings">
+  <div class="wrap split">
+    <div class="reveal">
+      <div class="eyebrow">Business meetings &amp; conferences</div>
+      <h2>Exceptional spaces <em>for every meeting</em></h2>
+      <p>Boardroom meetings to full-property celebrations — one team, every detail handled.</p>
+      
+      
+      <button class="btn dark" data-room="Best available" data-note="Meeting / event enquiry" style="margin-top:10px">Plan your event</button>
+      <div class="note"><span class="num">12</span><span><b>Events are the highest-value bookings.</b> One wedding or retreat fills the house. The current site buries meetings on a thin page; here it gets a homepage section, an enquiry path, and the Corporate Retreat package above it — three doors into the same sale.</span></div>
+    </div>
+    <ul class="meet-uses reveal">
+      <li><span class="n">i.</span><div><b>Corporate meetings &amp; retreats</b><span>Offsites with the forest as the breakout room.</span></div></li>
+      <li><span class="n">ii.</span><div><b>Weddings &amp; celebrations</b><span>Full-property bookings, DinX catering, bonfire to close.</span></div></li>
+      <li><span class="n">iii.</span><div><b>Family gatherings</b><span>Family rooms, group seating, snooker after dinner.</span></div></li>
+    </ul>
+  </div>
+</section>
+
+
+<!-- LIVE DEMO PROJECT -->
+<section class="demo-sec" id="demo">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Live demo project</div>
+      <h2>Try it like a guest. <em>Run it like an owner.</em></h2>
+      <p>Change a rate. Watch the site update. That is the control the hotel gets.</p>
+    </div>
+    <details class="quiet-collapse" id="demoCollapse"><summary>Owner console · live demo — open</summary>
+
+    <div class="demo-grid">
+      <div class="demo-panel reveal">
+        <h3>Owner console</h3>
+        <p>Tonight&rsquo;s rates, discount and announcement.</p>
+        <div class="rate-row"><label>Standard Room<small>Rs / night · published</small></label>
+          <input type="number" min="0" step="500" value="9500" data-rate-input="Standard Room" aria-label="Standard Room rate"></div>
+        <div class="rate-row"><label>Deluxe Room<small>Rs / night · published</small></label>
+          <input type="number" min="0" step="500" value="14500" data-rate-input="Deluxe Room" aria-label="Deluxe Room rate"></div>
+        <div class="rate-row"><label>Royal Suite<small>Rs / night · special (was 22,000)</small></label>
+          <input type="number" min="0" step="500" value="9000" data-rate-input="Royal Suite" aria-label="Royal Suite rate"></div>
+        <div class="rate-row"><label>Family Executive<small>Rs / night · published</small></label>
+          <input type="number" min="0" step="500" value="28000" data-rate-input="Family Executive" aria-label="Family Executive rate"></div>
+        <div class="rate-row"><label>Direct-booking discount<small>Only for guests who book here</small></label>
+          <span><input type="range" id="demoDiscount" min="0" max="30" value="10" aria-label="Direct booking discount percent">
+          <b id="demoDiscountOut">10% off</b></span></div>
+        <div class="rate-row"><label>Announcement bar<small>Shown to every guest, instantly</small></label>
+          <input type="text" id="demoAnnounceInput" value="This weekend: bonfire evening included with every direct booking" aria-label="Announcement bar text"></div>
+      </div>
+
+      <div class="demo-panel reveal">
+        <h3>What the guest sees</h3>
+        <p>Live preview from the booking form with the rooms.</p>
+        <div class="announce" id="demoAnnounce">This weekend: bonfire evening included with every direct booking</div>
+        <div class="estimate">
+          <div><span>Room</span><b id="estRoom">Deluxe Room</b></div>
+          <div><span>Dates</span><b id="estDates">—</b></div>
+          <div><span>Nightly rate</span><b id="estRate">—</b></div>
+          <div><span>Direct discount</span><b id="estDiscount">—</b></div>
+          <div class="total"><span>Estimated total</span><b id="estTotal">—</b></div>
+        </div>
+        <button class="btn" id="demoEnquiryBtn" type="button">Send this as a guest enquiry</button>
+        <p style="margin-top:16px">Opens WhatsApp to +92 335 0000996, pre-filled.</p>
+      </div>
+    </div>
+
+    <div class="counters reveal" aria-label="Demo session activity">
+      <div class="counter"><b id="cntEnquiry">0</b><span>Enquiries started</span></div>
+      <div class="counter"><b id="cntRoom">0</b><span>Room views</span></div>
+      <div class="counter"><b id="cntFloor">0</b><span>Tour stops explored</span></div>
+      <div class="counter"><b id="cntGallery">0</b><span>Gallery views</span></div>
+    </div>
+    <p class="reveal" style="color:rgba(243,234,214,.65);font-size:.9rem;margin-top:14px">This session&rsquo;s counters — a monthly report in the final build.</p>
+
+    <div class="demo-panel roi reveal">
+      <h3>What direct bookings are worth</h3>
+      <p>Direct bookings save the agent commission. Your numbers:</p>
+      <div class="roi-grid">
+        <label>Bookings per month (all channels)<input type="number" id="roiBookings" value="60" min="0"></label>
+        <label>Agent commission %<input type="number" id="roiCommission" value="18" min="0" max="60"></label>
+        <label>Share shifted to direct %<input type="number" id="roiShift" value="40" min="0" max="100"></label>
+        <div class="roi-out"><small>Commission kept by the hotel</small>
+          <b id="roiMonthly">—</b><span id="roiYearly">—</span></div>
+      </div>
+      <p style="margin:16px 0 0">Based on the published rates above.</p>
+    </div>
+    </details>
+    <div class="note"><span class="num">★</span><span><b>This is the renewal argument.</b> The site reports its own bookings every month. When the owner can see “the website produced 24 direct bookings and saved PKR X in commission”, the fee stops being a cost and becomes the cheapest sales channel they own.</span></div>
+  </div>
+</section>
+
+<!-- REVIEWS + LOCATION -->
+<section id="location" class="sage-band">
+  <div class="wrap">
+    <div class="review-band reveal">
+      <div class="stars" aria-label="4.5 out of 5 stars">★★★★★</div>
+      <div class="big">4.5</div>
+      <p>and counting — real reviews, shown where guests decide.</p>
+      <div class="note"><span class="num">8</span><span><b>Trust, honestly.</b> A nearby competitor shows 4.6★ from 822 reviews. Closing that gap starts with showing real reviews and asking every happy guest — the system is part of the build, the quotes are never fabricated.</span></div>
+    </div>
+
+    <div class="sec-head reveal" style="margin-top:110px">
+      <div class="eyebrow">Location &amp; contact</div>
+      <h2>A prime &amp; convenient <em>location</em></h2>
+      <p>Main Thandiani Road, Gali Banian, Abbottabad. About an hour from the city, a world above it.</p>
+    </div>
+    <div class="journey reveal">
+      <div class="leg"><b>Islamabad → Abbottabad</b><span>Motorway, 2–2.5 hours.</span></div>
+      <div class="leg"><b>Abbottabad → Thandiani</b><span>~1 hour, climbing to 2,750 m. Drive gently in fog.</span></div>
+      <div class="leg"><b>Arrive &amp; exhale</b><span>Message us before you leave Abbottabad — we&rsquo;ll guide you up.</span></div>
+    </div>
+    <div class="note"><span class="num">9</span><span><b>The location page is a conversion page.</b> Every unanswered “how is the road?” on Facebook is a booking that didn't happen. Honest road guidance + WhatsApp directions turn hesitation into arrivals.</span></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head reveal" style="text-align:center;margin-left:auto;margin-right:auto">
+      <div class="eyebrow">Before you ask</div>
+      <h2>Good <em>questions</em></h2>
+    </div>
+    <div class="faq reveal">
+      <details><summary>What is the rent per day?</summary><p>Standard Rs 9,500 · Deluxe Rs 14,500 · Royal Suite Rs 9,000 (was Rs 22,000) · Family Executive Rs 28,000 per night.</p></details>
+      <details><summary>How is the road from Abbottabad?</summary><p>About an hour through pine forest. Ordinary cars manage in dry weather; message us first in fog or snow.</p></details>
+      <details><summary>Is there parking? What about our driver?</summary><p>Yes — complimentary, on-site. Tell us about your driver when you book.</p></details>
+      <details><summary>What facilities does the hotel have?</summary><p>DinX restaurant, Wi-Fi, 24/7 room service, snooker room, meeting spaces, parking, bonfire, trekking, 24/7 security.</p></details>
+      <details><summary>Can we book the whole place for an event?</summary><p>Yes — full-property bookings with DinX catering. Send dates and headcount.</p></details>
+      <details><summary>What should we pack?</summary><p>Warm layers — evenings are bonfire-cold year-round. Shoes for forest walks.</p></details>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ABOUT -->
+<section id="about" class="facilities-sec">
+  <div class="wrap about-grid">
+    <div class="reveal">
+      <div class="eyebrow">About Grand Montis</div>
+      <h2>Refined elegance, <em>scenic Thandiani</em></h2>
+      <p>A premium mountain retreat in Thandiani, for leisure and business stays alike.</p>
+      
+      <p>Reliability, comfort, attention to detail — arrival to departure.</p>
+    </div>
+    <div class="reveal">
+      <div class="eyebrow">The Company</div>
+      <p style="margin-top:14px">Refined comfort, exceptional service, contemporary luxury.</p>
+      
+      <details><summary>The Vision</summary><p>Thandiani&rsquo;s defining mountain retreat — quiet pines above Abbottabad. <span style="color:var(--muted)">(Draft for owner approval.)</span></p></details>
+      <details><summary>The Mission</summary><p>Memorable stays — curated dining, elegant events, personal care. <span style="color:var(--muted)">(Draft for owner approval.)</span></p></details>
+      <div class="note"><span class="num">14</span><span><b>About, company, vision, mission — all kept.</b> Every word of the current About page is here, structured to read instead of scroll past. Vision/Mission were empty accordions on the live site; draft copy is supplied for the owner to approve or replace.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section id="blog">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Blog</div>
+      <h2>Stories from <em>the ridge</em></h2>
+      <p>Road guides, seasons and stories from the ridge.</p>
+    </div>
+    <div class="blog-grid reveal">
+      <a class="blog-card" href="#location"><img src="assets/forest.jpg" alt="Mist rolling through pine forest on the road to Thandiani"><span class="in"><span class="eyebrow">Road guide</span><h3>The road to Thandiani</h3><p>The drive, season by season.</p></span></a>
+      <a class="blog-card" href="#experiences"><img src="assets/bonfire.jpg" alt="Bonfire under a starry mountain sky"><span class="in"><span class="eyebrow">Experiences</span><h3>Nights by the bonfire</h3><p>Stars at 2,750 metres.</p></span></a>
+      <a class="blog-card" href="#dining"><img src="assets/dining.jpg" alt="DinX Restaurant interior at Grand Montis"><span class="in"><span class="eyebrow">Dining</span><h3>Dinner at DinX</h3><p>Inside the Grand Montis kitchen.</p></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- COMMUNITY + CONTACT -->
+<section id="contact">
+  <div class="wrap community-grid">
+    <div class="reveal">
+      <div class="eyebrow">Join our community</div>
+      <h2>Discover our world <em>beyond the stay</em></h2>
+      <p>Seasonal offers and first snowfall — occasionally, never spammed.</p>
+      <a class="btn dark" href="mailto:info@grandmontishotel.com?subject=Join%20the%20Grand%20Montis%20community&amp;body=Assalam-o-Alaikum%20Grand%20Montis%2C%0A%0APlease%20add%20me%20to%20the%20community%20list%20for%20seasonal%20offers%20and%20news%20from%20Thandiani.%0A%0AName%3A%20" style="margin-top:10px">Join the community</a>
+      <ul class="story-list">
+        <li><a href="#location"><b>The road to Thandiani</b><span>Road guide &amp; arrival tips →</span></a></li>
+        <li><a href="#experiences"><b>Nights by the bonfire</b><span>Experiences on the ridge →</span></a></li>
+        <li><a href="#dining"><b>Dinner at DinX</b><span>Local &amp; international menu →</span></a></li>
+      </ul>
+
+      <form class="touch-form" id="touchForm" aria-label="Get in touch">
+        <div class="eyebrow" style="margin-top:18px">Get in touch</div>
+        <label>Name<input type="text" id="tfName" required autocomplete="name" placeholder="Your name"></label>
+        <label>Email address<input type="email" id="tfEmail" required autocomplete="email" placeholder="you@example.com"></label>
+        <label>Subject<input type="text" id="tfSubject" placeholder="Booking, event, question…"></label>
+        <label>Message<textarea id="tfMessage" required placeholder="Assalam-o-Alaikum, I would like to ask about…"></textarea></label>
+        <span><button class="btn dark" type="submit">Send via WhatsApp</button>
+        <button class="btn" type="button" id="tfMail">Send by email</button></span>
+        <p style="font-size:.88rem;margin:0">We reply personally.</p>
+      </form>
+      <div class="note"><span class="num">13</span><span><b>The community list is an owned channel.</b> The current site asks guests to “join our community” with nowhere to join. Here the list captures past guests for seasonal offers — repeat bookings that cost no commission at all. Stories double as the SEO content the audit found missing.</span></div>
+    </div>
+    <div class="contact-card reveal">
+      <div class="eyebrow" style="color:#e8d9b8">Connect with Grand Montis</div>
+      <h3>Talk to Grand Montis</h3>
+      <p>Call, message or write — we confirm personally.</p>
+      <a class="contact-row" href="tel:+923350000996"><small>Call / WhatsApp</small><b>+92-335-0000-996</b></a>
+      <a class="contact-row" href="tel:+92992862627"><small>Landline</small><b>+92-992-862627</b></a>
+      <a class="contact-row" href="mailto:info@grandmontishotel.com"><small>Email</small><b>info@grandmontishotel.com</b></a>
+      <div class="contact-row"><small>Address</small><b>Main Thandiani Road, Gali Banian, Abbottabad</b></div>
+      <a class="btn" href="https://wa.me/923350000996?text=Assalam-o-Alaikum%20Grand%20Montis%2C%20I%20would%20like%20to%20ask%20about%20a%20stay." target="_blank" rel="noopener">WhatsApp the hotel</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- THE PITCH -->
+<section class="pitch-sec" id="pitch">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Why rebuild · the pitch</div>
+      <h2>A sellable hotel. <em>An unsellable website.</em></h2>
+      <p>The hotel sells itself. The website doesn&rsquo;t.</p>
+    </div>
+    <details class="quiet-collapse light" id="pitchCollapse"><summary>Audit scores · today vs. this build — open</summary>
+    <div class="reveal">
+      <div class="score-row"><b>Reachability</b><div class="score-bar"><i style="width:30%"></i></div><span class="val">3/10</span></div>
+      <div class="score-row"><b>Booking path</b><div class="score-bar"><i style="width:20%"></i></div><span class="val">2/10</span></div>
+      <div class="score-row"><b>SEO</b><div class="score-bar"><i style="width:20%"></i></div><span class="val">2/10</span></div>
+      <div class="score-row"><b>Trust &amp; reviews</b><div class="score-bar"><i style="width:30%"></i></div><span class="val">3/10</span></div>
+    </div>
+
+    <div class="ba-grid">
+      <div class="ba reveal">
+        <h3>Today</h3>
+        <ul>
+          <li>Unreachable from outside test routes (hosting/firewall)</li>
+          <li>“-144% Off” Royal Suite bug; guests ask “rent per day?” on Facebook</li>
+          <li>Agents sell a PKR 79,999 package the hotel never listed</li>
+          <li>Room names disagree with social media</li>
+          <li>Thin pages, duplicate meta, login page in Google</li>
+          <li>4.5★ / 87 reviews — shown nowhere</li>
+        </ul>
+      </div>
+      <div class="ba after reveal">
+        <h3>With this build</h3>
+        <ul>
+          <li>Dates to WhatsApp enquiry in one tap</li>
+          <li>Hotel film + scrollable 3D model tour</li>
+          <li>Every current feature kept</li>
+          <li>Real rates, occupancy, discount maths fixed</li>
+          <li>Offers priced by the hotel</li>
+          <li>Road &amp; parking questions answered upfront</li>
+          <li>Monthly report: bookings &amp; commission saved</li>
+        </ul>
+      </div>
+    </div>
+
+    </details>
+    <div class="sec-head reveal">
+      <div class="eyebrow">Investment</div>
+      <h2>Three ways in. <em>One signature.</em></h2>
+      <p>Design, build, booking funnel, SEO, training, 30 days&rsquo; support.</p>
+    </div>
+    <div class="tier-grid">
+      <article class="tier reveal">
+        <h3>Essential</h3><div class="price">$1,500</div>
+        <ul><li>New homepage + rooms, dining, location</li><li>WhatsApp booking funnel</li><li>Rates &amp; offers pages</li><li>SEO foundations + redirects</li></ul>
+        <div class="foot"><button class="link-btn" data-tier="Essential ($1,500)">Start with Essential →</button></div>
+      </article>
+      <article class="tier reveal">
+        <h3>Premium</h3><div class="price">$2,500</div>
+        <ul><li>Everything in Essential</li><li>Individual room pages + gallery</li><li>Packages &amp; seasonal offers engine</li><li>Reviews system + analytics report</li></ul>
+        <div class="foot"><button class="link-btn" data-tier="Premium ($2,500)">Start with Premium →</button></div>
+      </article>
+      <article class="tier sig reveal">
+        <span class="badge">This demo</span>
+        <h3>Signature</h3><div class="price">$3,500</div>
+        <ul><li>Everything in Premium</li><li>3D model tour, day to night + hotel scroll film</li><li>Owner console — rates &amp; offers, no code</li><li>Direct-booking perks + ROI reporting</li><li>Photo-shoot art direction</li></ul>
+        <div class="foot"><button class="btn" data-tier="Signature ($3,500)">Build the Signature site</button></div>
+      </article>
+    </div>
+
+    <div class="timeline reveal" aria-label="Six week timeline">
+      <div><b>Week 1</b><span>Verify hosting reachability, lock rates &amp; room names</span></div>
+      <div><b>Week 2</b><span>Copy, sitemap &amp; design system</span></div>
+      <div><b>Week 3</b><span>Photo shoot on the ridge</span></div>
+      <div><b>Week 4</b><span>Build: pages, booking, 3D tour</span></div>
+      <div><b>Week 5</b><span>Owner console, SEO, redirects</span></div>
+      <div><b>Week 6</b><span>Staff training &amp; launch</span></div>
+    </div>
+    <div class="note"><span class="num">$</span><span><b>How to present this:</b> don't sell a website — sell the bookings. Walk the audit scores, scroll the 3D model from day to night, change a rate live in the demo, then show the commission maths. The $3,500 Signature tier is the anchor because the 3D model tour, hotel scroll film and owner console only live there.</span></div>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section class="final">
+  <img class="bg" src="assets/montis-night.jpg" alt="Grand Montis Hotel at night, windows and terrace lights glowing on the Thandiani hillside">
+  <div class="wrap reveal">
+    <div class="eyebrow" style="color:#e8d9b8">Grand Montis · Thandiani</div>
+    <h2>The pines are <em>waiting.</em></h2>
+    <p>Pick your dates. We'll confirm personally, at the best rate we offer anywhere.</p>
+    <a class="btn" href="#book">Check availability</a>
+    <div class="note" style="max-width:760px;margin:34px auto 0"><span class="num">10</span><span><b>One action, everywhere.</b> Hero, rooms, offers, footer, sticky mobile bar — every path leads to the same tracked enquiry. That focus is what makes this a booking machine instead of a brochure.</span></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="brand">Grand Montis</div>
+        <p>Comfort, elegance and tranquility — in the pines above Abbottabad.</p>
+        <p>★ 4.5 · 87 Google reviews</p>
+        <p class="foot-contact"><b style="color:#e8d9b8">Office:</b> Main Thandiani Road, Gali Banian, Abbottabad<br>
+        <a href="tel:+923350000996">+92-335-0000-996</a> · <a href="tel:+92992862627">+92-992-862627</a><br>
+        <a href="mailto:info@grandmontishotel.com">info@grandmontishotel.com</a></p>
+      </div>
+      <div><h4>Hotel</h4><a href="#rooms">Standard Room</a><a href="#rooms">Deluxe Room</a><a href="#rooms">Royal Suite</a><a href="#rooms">Family Executive</a><a href="#offers">Offers &amp; packages</a></div>
+      <div><h4>Useful links</h4><a href="#top">Home</a><a href="#about">About Us</a><a href="#dining">Dining</a><a href="#meetings">Meetings</a><a href="#blog">Blog</a><a href="#contact">Contact Us</a><a href="#dining">DinX Restaurant</a><a href="#facilities">Facilities &amp; amenities</a><a href="#meetings">Meetings &amp; events</a><a href="#experiences">Experiences</a><a href="#gallery">Gallery</a><a href="#location">Location &amp; road guide</a><a href="#contact">Join our community</a></div>
+      <div><h4>Book</h4><a href="#book">Check availability</a><a href="https://wa.me/923350000996?text=Assalam-o-Alaikum%20Grand%20Montis%2C%20I%20would%20like%20to%20ask%20about%20a%20stay." target="_blank" rel="noopener">WhatsApp the hotel</a><a href="#demo">Live demo</a><a href="#pitch">The pitch</a></div>
+    </div>
+    <div class="foot-base">
+      <span>© 2026 Grand Montis Hotel · Redesign concept, real published rates.</span>
+      <span>Thandiani · Abbottabad · Pakistan</span>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a class="btn ghost" href="#tour">3D Tour</a>
+  <a class="btn ghost" href="#rooms">Rooms</a>
+  <a class="btn" href="#book">Book Now</a>
+</div>
+
+<dialog id="enquiryDialog" aria-labelledby="dlgTitle">
+  <button class="modal-close" id="dlgClose" aria-label="Close">✕</button>
+  <div class="modal-in">
+    <div class="eyebrow">Direct enquiry</div>
+    <h3 id="dlgTitle">Your enquiry is ready</h3>
+    <p id="dlgSub">This opens WhatsApp to the hotel on +92 335 0000996, pre-filled — or copy it to see exactly what the guest sends.</p>
+    <div class="enquiry" id="enquiryText"></div>
+    <div class="modal-actions">
+      <a class="btn" id="waBtn" href="https://wa.me/923350000996" target="_blank" rel="noopener">Send on WhatsApp</a>
+      <button class="btn dark" id="copyBtn">Copy enquiry</button>
+      <button class="btn dark" id="dlgDone">Done</button>
+    </div>
+  </div>
+</dialog>
+<div class="toast" id="toast">Enquiry copied</div>
+
+<dialog class="room-dialog" id="roomDialog" aria-labelledby="roomDlgTitle">
+  <button class="modal-close" id="roomDlgClose" aria-label="Close room details" style="z-index:2;background:rgba(251,248,241,.9)">✕</button>
+  <div class="ph"><img id="roomDlgImg" src="assets/deluxe.jpg" alt=""></div>
+  <div class="modal-in" style="padding-top:26px">
+    <div class="eyebrow" id="roomDlgTag">Room</div>
+    <h3 id="roomDlgTitle">Deluxe Room</h3>
+    <p id="roomDlgDesc"></p>
+    <ul class="tick-list" id="roomDlgList" style="margin:16px 0 20px"></ul>
+    <div class="estimate" style="margin-bottom:18px">
+      <div><span>Published rate</span><b id="roomDlgRate">—</b></div>
+    </div>
+    <div class="modal-actions">
+      <button class="btn" id="roomDlgBook">Check availability</button>
+      <button class="btn dark" id="roomDlgDone">Keep exploring</button>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+  <img id="lbImg" src="assets/aerial.jpg" alt="">
+  <div class="bar">
+    <button id="lbPrev" aria-label="Previous photo">←</button>
+    <span id="lbCap"></span>
+    <button id="lbNext" aria-label="Next photo">→</button>
+    <button id="lbClose" aria-label="Close photo viewer">✕</button>
+  </div>
+</dialog>
+
+<div class="pitch-bar" id="pitchBar" role="dialog" aria-label="Guided pitch">
+  <div class="step" id="pitchStep">Guided pitch</div>
+  <h3 id="pitchTitle"></h3>
+  <p id="pitchText"></p>
+  <div class="row">
+    <button id="pitchPrev" type="button">← Back</button>
+    <button id="pitchNext" class="primary" type="button">Next →</button>
+    <button id="pitchAuto" type="button" aria-pressed="false">▶ Auto-play</button>
+    <button id="pitchExit" type="button">Exit</button>
+    <span class="count" id="pitchCount"></span>
+  </div>
+</div>
+
+
+<script src="js/script-1.js"></script>
+<script src="js/script-2.js"></script>
+<script src="assets/three.min.js"></script>
+<script src="js/script-3.js"></script>
+
+<script src="js/script-4.js"></script>
+
+<dialog id="accountDialog" aria-labelledby="acctTitle">
+  <button class="modal-close" id="acctClose" aria-label="Close">✕</button>
+  <div class="modal-in">
+    <div class="eyebrow">Grand Montis guest account</div>
+    <h3 id="acctTitle">Register</h3>
+    <p id="acctSub">Create your guest account for faster bookings and community offers. This demo sends the request to the hotel by email — the final build adds secure sign-in.</p>
+    <form class="touch-form" id="acctForm">
+      <label>Name<input type="text" id="acctName" autocomplete="name" placeholder="Your name"></label>
+      <label>Email address<input type="email" id="acctEmail" required autocomplete="email" placeholder="you@example.com"></label>
+      <span><button class="btn dark" type="submit" id="acctSubmit">Register by email</button></span>
+    </form>
+  </div>
+</dialog>
+
+<dialog id="privacyDialog" aria-labelledby="privTitle">
+  <button class="modal-close" id="privClose" aria-label="Close">✕</button>
+  <div class="modal-in">
+    <div class="eyebrow">Privacy</div>
+    <h3 id="privTitle">Cookie &amp; privacy note</h3>
+    <p>This website uses cookies or similar technologies to enhance your browsing experience and provide personalized recommendations. By continuing to use our website, you agree to our Privacy Policy. The final build publishes the full policy here and only sets non-essential cookies after consent.</p>
+    <div class="modal-actions"><button class="btn dark" id="privDone" type="button">Understood</button></div>
+  </div>
+</dialog>
+
+<div class="cookie" id="cookieBar" role="dialog" aria-label="Cookie consent" hidden>
+  <b>Cookies</b>
+  <p>We use cookies to improve your stay. <button type="button" id="cookiePolicy" style="border:0;padding:0;min-height:0;text-decoration:underline;font-weight:600;color:inherit;background:none">Privacy Policy</button></p>
+  <div class="row">
+    <button type="button" class="primary" id="cookieAccept">Accept</button>
+    <button type="button" id="cookieDecline">Decline</button>
+  </div>
+</div>
+
+<script src="js/script-5.js"></script>
+<script src="js/script-6.js"></script>
+</body>
+</html>
