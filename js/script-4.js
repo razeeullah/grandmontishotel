@@ -1,4 +1,4 @@
-/* Live demo project: owner console, ROI, room/gallery modals, guided pitch */
+/* Live demo project: owner console, ROI, room/gallery modals, agency mode tabs, guided pitch */
 (function(){
   var counts={enquiry:0,room:0,floor:0,gallery:0};
   var els={enquiry:'cntEnquiry',room:'cntRoom',floor:'cntFloor',gallery:'cntGallery'};
@@ -54,6 +54,33 @@
   });
   update();
 
+  /* Agency Pitch & Owner Mode tabs & drawer toggle */
+  var agencySec=document.getElementById('agency-mode');
+  var agencyBtn=document.getElementById('agencyModeBtn');
+  var tabBtns=document.querySelectorAll('[data-agency-tab]');
+  var tabPanels=document.querySelectorAll('.agency-panel');
+  function setAgencyTab(id){
+    if(agencySec)agencySec.hidden=false;
+    if(agencyBtn)agencyBtn.setAttribute('aria-expanded','true');
+    tabBtns.forEach(function(b){
+      b.setAttribute('aria-selected',b.getAttribute('data-agency-tab')===id?'true':'false');
+    });
+    tabPanels.forEach(function(p){p.hidden=(p.id!==id)});
+  }
+  tabBtns.forEach(function(b){
+    b.addEventListener('click',function(){setAgencyTab(b.getAttribute('data-agency-tab'))});
+  });
+  if(agencyBtn&&agencySec){
+    agencyBtn.addEventListener('click',function(){
+      agencySec.hidden=false;
+      agencyBtn.setAttribute('aria-expanded','true');
+      agencySec.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+    });
+  }
+  document.querySelectorAll('[data-open-agency]').forEach(function(el){
+    el.addEventListener('click',function(){setAgencyTab('demo')});
+  });
+
   document.getElementById('demoEnquiryBtn').addEventListener('click',function(){
     var e=estimate();
     pendingNote='Demo estimate: '+pkr(e.total)+' for '+e.nights+' night'+(e.nights>1?'s':'')+
@@ -79,26 +106,26 @@
       document.getElementById('enquiryText').textContent=
         'Assalam-o-Alaikum, thank you for your time today.\n\n'+
         'As discussed, the '+b.getAttribute('data-tier')+' package rebuilds Grand Montis as a direct-booking site: '+
-        'a clear, premium homepage with direct booking, a scrollable 3D model of the hotel, room pages with real rates, offers you control, and a monthly bookings report.\n\n'+
-        'Next step: verify the hosting reachability, confirm room rates and names, and we start Week 1. Shall I send the full proposal?';
+        'a clear homepage with direct booking, a scrollable 3D model of the hotel, room details with real rates, packages you control, and monthly enquiry reporting.\n\n'+
+        'Next step: verify hosting reachability, confirm room rates and names, and we start Week 1. Shall I send the full proposal?';
       if(typeof dlg.showModal==='function')dlg.showModal();else dlg.setAttribute('open','');
     });
   });
 
-  /* room detail modal — the room page, in miniature */
+  /* Room detail modal */
   var roomData={
-    'Standard Room':{img:'assets/twin.webp',tag:'Adult 2 · Child 1 · Rs 9,500',
-      desc:'Refined comfort with elegant interiors and modern amenities, surrounded by serene mountain views — a peaceful and relaxing retreat.',
-      list:['Adult 2 · Child 1','Mountain-view setting','En-suite with hot shower','High-speed Wi-Fi · 24/7 room service']},
-    'Deluxe Room':{img:'assets/deluxe.jpg',tag:'Most booked · Adult 2 · Child 0',
-      desc:'The signature Grand Montis room — a king bed facing a full wall of glass and nothing but pines beyond it.',
-      list:['Adult 2 · Child 0','King bed, forest-view window','En-suite with hot shower','Steps from DinX Restaurant']},
-    'Royal Suite':{img:'assets/royal.jpg',tag:'Special rate · Adult 2 · Child 1',
-      desc:'Our most private stay — the Royal Suite opens onto its own terrace over the lawn. Published special: Rs 9,000/night, was Rs 22,000.',
-      list:['Adult 2 · Child 1','Private terrace over the lawn','En-suite with hot shower','Honeymoon package available']},
-    'Family Executive':{img:'assets/family.jpg',tag:'For families · Adult 2 · Child 1',
-      desc:'The family flagship — room for everyone to spread out under one roof, steps from the restaurant.',
-      list:['Adult 2 · Child 1','Sitting area for the whole family','En-suite with hot shower','Weekend Family Escape package available']}
+    'Standard Room':{img:'assets/twin.webp',tag:'Up to 2 adults, 1 child · Rs 9,500',
+      desc:'Two beds or a double facing the valley slope, with en-suite hot water, Wi-Fi, and 24/7 room service.',
+      list:['Up to 2 adults, 1 child','Mountain-view setting','En-suite with hot shower','High-speed Wi-Fi · 24/7 room service']},
+    'Deluxe Room':{img:'assets/deluxe.jpg',tag:'Most booked · Up to 2 adults',
+      desc:'King bed facing a full wall of glass overlooking the Thandiani pine forest.',
+      list:['Up to 2 adults','King bed, forest-view window','En-suite with hot shower','Steps from DinX Restaurant']},
+    'Royal Suite':{img:'assets/royal.jpg',tag:'Special rate · Up to 2 adults, 1 child',
+      desc:'Opens onto its own private terrace above the lower lawn. Published special: Rs 9,000/night (regularly Rs 22,000).',
+      list:['Up to 2 adults, 1 child','Private terrace over the lawn','En-suite with hot shower','Honeymoon package available']},
+    'Family Executive':{img:'assets/family.jpg',tag:'For families · Up to 2 adults, 1 child',
+      desc:'Extra space and a sitting area for families under one roof, steps from DinX Restaurant.',
+      list:['Up to 2 adults, 1 child','Separate sitting area','En-suite with hot shower','Weekend Family Escape package available']}
   };
   var roomDlg=document.getElementById('roomDialog'),currentRoom='Deluxe Room';
   document.querySelectorAll('[data-view-room]').forEach(function(b){
@@ -127,7 +154,7 @@
     window.__demoCount('enquiry');openEnquiry();
   });
 
-  /* gallery lightbox */
+  /* Gallery lightbox */
   var shots=[].slice.call(document.querySelectorAll('[data-gallery]')),lbIdx=0;
   var lb=document.getElementById('lightbox');
   function showShot(i){
@@ -147,26 +174,26 @@
     if(lb.open)lb.close();else lb.removeAttribute('open')});
   lb.addEventListener('click',function(e){if(e.target===lb&&lb.open)lb.close()});
 
-  /* guided pitch presenter */
+  /* Guided pitch presenter */
   var steps=[
-    {sel:'#top',title:'The hook — a clear hero, not a brochure',
-     text:'“Above the crowds. In the pines.” The real hotel, one promise, two actions — no form, no clutter. Booking sits with the rooms, where dates turn into a pre-filled WhatsApp enquiry. Today guests leave to ask “rent per day?” on Facebook — this page answers before they ask.'},
-    {sel:'#film',film:true,title:'The real hotel — scroll the film',
-     text:'This is Grand Montis’ own film, scrubbed by the scroll: aerial arrival, the sign and glass lift, DinX, the lawns at dusk, rooms, mist over the ridge, breakfast above the clouds. No stock footage, no brochure words — the property sells itself, chapter by chapter, and ends on “Dine above the clouds” with a booking action.'},
-    {sel:'#tour',tour:true,title:'The hotel in 3D — day to night',
-     text:'Guests scroll and the camera travels around a true 3D model of the hotel, built feature by feature from its photographs — terraced gardens, the checkered glass lift, balconies and rooms, into dusk, ending on the whole property lit at night. Drag to look around, switch Day/Dusk/Night live, even lift the roofs in exploded view. It still ends in a booking action.'},
-    {sel:'#rooms',title:'Rooms that sell themselves',
-     text:'The hotel’s real published rates on every card — Standard Rs 9,500, Deluxe Rs 14,500, Royal Suite Rs 9,000 special (was Rs 22,000, “-144% Off” bug fixed to 59%), Family Executive Rs 28,000 — with adult/child occupancy. Tap “View room” for the room page in miniature.'},
-    {sel:'#facilities',title:'Every feature from the current site — covered',
-     text:'Nothing is lost in the redesign: Register/Sign in, English selector, About/Company/Vision/Mission, Blog, snooker room, high-speed Wi-Fi, 24/7 room service, meeting spaces, complimentary parking, DinX signature dining, join-our-community, the Get-in-Touch form, cookie consent and both real phone numbers. Each one rewritten to sell, with an enquiry path attached.'},
-    {sel:'#demo',title:'The owner runs it — no code, no agency',
-     text:'Change a rate live and watch the guest estimate move. Then the commission maths: every booking shifted from an agent to direct keeps that commission in the hotel. This report is the renewal argument.'},
-    {sel:'#pitch',title:'Why rebuild — the audit',
-     text:'Reachability 3/10, booking 2/10, SEO 2/10, trust 3/10. Agents already sell Grand Montis packages the hotel never listed. The hotel is sellable; the website is not.'},
-    {sel:'.tier-grid',title:'Investment — Signature is the anchor',
-     text:'Essential $1,500, Premium $2,500, Signature $3,500 — and the 3D model tour, hotel scroll film, owner console and ROI reporting only live in Signature. Six weeks from hosting fix to launch.'},
-    {sel:'.final',title:'The close',
-     text:'“Verify the hosting. Approve the concept. Start taking direct bookings.” One action everywhere on the page, every tap counted — that focus is what makes the Signature build pay for itself.'}
+    {sel:'#top',title:'A grounded hero for the actual hotel',
+     text:'“Above the crowds, in the pines.” Opens on Grand Montis by day with plainspoken mountain-lodge positioning and two direct actions. Booking stays paired with room rates below.'},
+    {sel:'#film',film:true,title:'Real property footage, scrubbed by scroll',
+     text:'Grand Montis’ own film scrubbed chapter by chapter as the visitor scrolls — aerial arrival, glass lift, DinX dining room, pine mist, and morning breakfast.'},
+    {sel:'#tour',tour:true,title:'Interactive 3D property model',
+     text:'Modelled feature by feature from the hotel photographs. Guests can drag to orbit, toggle Day/Dusk/Night, switch snowfall, or open Exploded View.'},
+    {sel:'#rooms',title:'Published rates and WhatsApp booking funnel',
+     text:'Standard Rs 9,500, Deluxe Rs 14,500, Royal Suite Rs 9,000 special (fixed from the live site’s -144% error to 59% saved), and Family Executive Rs 28,000, feeding straight into WhatsApp.'},
+    {sel:'#facilities',title:'Consolidated ridge life & ten hotel facilities',
+     text:'Merged duplicate Experiences and Facilities card grids into three concrete ridge photographs and a scannable 10-item specification ledger.'},
+    {sel:'#demo',tab:'demo',title:'Agency Mode: live owner rate console & ROI',
+     text:'Separated below the guest site so pricing never interrupts guests. Edit nightly rates live to watch room cards and commission retention update immediately.'},
+    {sel:'#pitch',tab:'pitch',title:'Agency Mode: current website audit',
+     text:'Side-by-side comparison of the current site gaps (reachability, broken discount maths, hidden rates) against this direct-booking rebuild.'},
+    {sel:'.tier-grid',tab:'pitch',title:'Project tiers & six-week schedule',
+     text:'Essential $1,500, Premium $2,500, Signature $3,500 — with the 3D tour, scroll film, and owner console in Signature.'},
+    {sel:'.final',title:'Clear closing path',
+     text:'Guest experience ends cleanly on a single availability action; agency tools remain cleanly tucked below the guest footer.'}
   ];
   var bar=document.getElementById('pitchBar'),stepIdx=-1,autoTimer=null;
   var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -178,9 +205,8 @@
     document.getElementById('pitchText').textContent=st.text;
     document.getElementById('pitchCount').textContent=(stepIdx+1)+' / '+steps.length;
     document.getElementById('pitchPrev').disabled=stepIdx===0;
-    document.getElementById('pitchNext').textContent=stepIdx===steps.length-1?'Finish ✓':'Next →';
-    if(st.sel==='#demo')document.getElementById('demoCollapse').open=true;
-    if(st.sel==='#pitch')document.getElementById('pitchCollapse').open=true;
+    document.getElementById('pitchNext').textContent=stepIdx===steps.length-1?'Finish':'Next →';
+    if(st.tab)setAgencyTab(st.tab);
     if(st.tour||st.film){
       var secEl=document.getElementById(st.tour?'tour':'film');
       var total=secEl.offsetHeight-window.innerHeight;
@@ -195,9 +221,9 @@
   function stopAuto(){
     if(autoTimer)clearInterval(autoTimer);autoTimer=null;
     var b=document.getElementById('pitchAuto');
-    b.textContent='▶ Auto-play';b.setAttribute('aria-pressed','false');
+    b.textContent='Auto-play';b.setAttribute('aria-pressed','false');
   }
-  function exitPitch(){stopAuto();setSpin(false);bar.classList.remove('on');stepIdx=-1}
+  function exitPitch(){stopAuto();if(typeof setSpin==='function')setSpin(false);bar.classList.remove('on');stepIdx=-1}
   document.querySelectorAll('.js-start-pitch').forEach(function(b){
     b.addEventListener('click',function(){bar.classList.add('on');goStep(0)});
   });
@@ -208,7 +234,7 @@
   document.getElementById('pitchExit').addEventListener('click',exitPitch);
   document.getElementById('pitchAuto').addEventListener('click',function(){
     if(autoTimer){stopAuto();return}
-    this.textContent='⏸ Pause';this.setAttribute('aria-pressed','true');
+    this.textContent='Pause';this.setAttribute('aria-pressed','true');
     autoTimer=setInterval(function(){
       if(stepIdx>=steps.length-1){exitPitch()}else goStep(stepIdx+1);
     },7000);
